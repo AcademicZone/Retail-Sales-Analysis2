@@ -13,7 +13,7 @@ This beginner-friendly portfolio project analyses a fictional retail company's s
 7. What is the average order value?
 
 ## Tools
-- SQL (SQLite) for querying and analysis
+- MYSql for querying and analysis
 - Excel for initial inspection and optional pivot tables
 - Power BI for an optional interactive dashboard
 
@@ -34,7 +34,7 @@ Retail_Sales_Analysis/
 
 ## How to run
 1. Download the CSV file.
-2. Open DB Browser for SQLite or another SQLite client.
+2. Open MySql.
 3. Create a database and import the CSV as a table named `retail_sales`.
 4. Open `sql/analysis_queries.sql`.
 5. Run each query and review the results.
